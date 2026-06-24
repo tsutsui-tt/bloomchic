@@ -1,0 +1,166 @@
+@charset "UTF-8";
+
+/* ==========================================================================
+   Contact/Confirm/Thanks Pages Styling
+   ========================================================================== */
+.confirm,
+.thanks {
+    text-align: center;
+    padding: 100px 0 287px;
+    background: linear-gradient(to top, #FDF9ED, #FBEEF3);
+}
+
+.confirm__desc,
+.thanks__desc {
+    margin-top: 50px;
+    font-weight: 700;
+    line-height: 2;
+}
+
+.thanks__desc--sub {
+    margin-top: 1.5em;
+    font-weight: 700;
+    line-height: 2;
+}
+
+.confirm__inner {}
+
+/* ==========================================================================
+   Form Components
+   ========================================================================== */
+.form-block {
+    margin-top: 50px;
+}
+
+.form-inner {
+    padding: 0 100px 50px;
+    margin-bottom: 50px;
+    background-color: #fff;
+}
+
+.form-block ul {}
+
+.form-block ul li {
+    display: flex;
+    align-items: center;
+    padding: 50px 0 10px;
+    border-bottom: solid 1px #665C5C;
+}
+
+.form-block ul li:nth-of-type(1) {
+    padding-top: 50px;
+}
+
+.form-block ul li:nth-of-type(5) {
+    align-items: flex-start;
+}
+
+.form__box {
+    width: 246px;
+    padding: 0 0 0 30px;
+    text-align: left;
+}
+
+.form__input {
+    width: 385px;
+    text-align: left;
+    overflow-wrap: break-word;
+}
+
+span.required {
+    display: none;
+}
+
+.form__check-box {
+    display: none;
+}
+
+.form__btn {
+    margin: 16px auto 0;
+    text-align: center;
+}
+
+.form__btn input {
+    width: 240px;
+    border-radius: 100px;
+    padding: 7px 0 8px;
+    color: #fff;
+    background-color: #E887A5;
+}
+
+/* ==========================================================================
+   Media Queries
+   ========================================================================== */
+@media screen and (min-width: 681px) {}
+
+@media screen and (max-width: 680px) {
+    .thanks {
+        padding: 100px 0 69.33vw;
+    }
+
+    .confirm__desc,
+    .thanks__desc {
+        margin-top: 40px;
+        font-size: 15px;
+        line-height: 2.1;
+    }
+
+    .thanks__desc--sub {
+        font-size: 15px;
+        line-height: 2.1;
+    }
+
+    .confirm {
+        padding: 80px 0 70vw;
+        border-radius: 16vw 16vw 0 0;
+    }
+
+    .confirm__inner {}
+
+    .confirm__inner p.sub-title {}
+
+    .confirm__inner h2.confirm__title.title {}
+
+    .form-block {
+        padding: 0 4vw 0 4vw;
+        margin-top: 40px;
+    }
+
+    .form-inner {
+        padding: 0 10px 30px;
+    }
+
+    .form-block ul {}
+
+    .form-block ul li {
+        display: block;
+        padding: 22px 0 10px 6px;
+    }
+
+    .form-block ul li:nth-of-type(1) {
+        padding-top: 30px;
+    }
+
+    .form__box {
+        padding: 0;
+        font-size: 15px;
+        line-height: 1.25;
+    }
+
+    .form__input {
+        padding-top: 3px;
+        width: 316px;
+        line-height: 1.25;
+    }
+
+    .form__btn {
+        margin: 14px auto 0;
+    }
+}
+
+@media screen and (max-width: 375px) {
+    .form__input {
+        width: 84.27vw;
+        font-size: 4vw;
+    }
+}

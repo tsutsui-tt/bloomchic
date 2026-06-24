@@ -1,0 +1,302 @@
+@charset "UTF-8";
+
+/* Base & Utilities
+***************************************************************/
+html {
+    font-size: 16px;
+    font-family: "Zen Old Mincho", serif;
+    color: #665C5C;
+    font-weight: 400;
+    letter-spacing: 0;
+    line-height: 1.42;
+    scroll-behavior: smooth;
+}
+
+body {
+    overflow-x: hidden;
+}
+
+a {
+    cursor: pointer;
+}
+
+/* コンテンツ幅 (Layout Containers) */
+.inner {
+    max-width: 850px;
+    width: 100%;
+    margin: 0 auto;
+}
+
+.inner2 {
+    max-width: 1080px;
+    width: 100%;
+    margin: 0 auto;
+}
+
+/* Typography components */
+.title {
+    text-align: center;
+    font-weight: 700;
+    margin-top: 6px;
+}
+
+.sub-title {
+    font-size: 36px;
+    text-align: center;
+    font-weight: 900;
+    background: linear-gradient(180deg, #E887A5 0%, #FBEEF3 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/* Background Sections */
+.bg1 {
+    background: linear-gradient(to top, #FDF9ED, #FBEEF3);
+    border-radius: 0 0 60px 60px;
+    position: relative;
+    z-index: 1;
+}
+
+.bg2 {
+    background-image: url(../../images/bg2.png);
+    content: "";
+    display: inline-block;
+    background-repeat: no-repeat;
+    vertical-align: middle;
+    background-size: cover;
+    width: 100%;
+    height: auto;
+    padding-bottom: 200px;
+    margin-top: -80px;
+    background-attachment: fixed;
+}
+
+/* Side Text Component */
+.left-text {
+    font-size: 120px;
+    line-height: 1;
+    color: #fff;
+    position: absolute;
+    left: -8px;
+    writing-mode: vertical-rl;
+    -ms-writing-mode: tb-rl;
+    z-index: -1;
+}
+
+/* Button Component (BEM Block)
+***************************************************************/
+.btn {
+    display: inline-block;
+    width: 160px;
+    border: solid 1px #665C5C;
+    border-radius: 22px;
+    font-weight: 700;
+    text-align: center;
+    position: relative;
+    transition: .3s;
+    text-decoration: none;
+    color: inherit;
+}
+
+/* Button Modifiers */
+.btn--contact {
+    padding: 8px 0 9px;
+}
+
+.btn--contact::before {
+    background-image: url(../../images/mail.svg);
+    content: "";
+    display: inline-block;
+    background-repeat: no-repeat;
+    vertical-align: middle;
+    background-size: cover;
+    position: absolute;
+    top: 50%;
+    left: 16px;
+    transform: translateY(-50%);
+    width: 19px;
+    height: 14px;
+}
+
+.btn--onlineshop {
+    padding: 8px 0 9px 8px;
+}
+
+.btn--onlineshop::before {
+    background-image: url(../../images/cart.svg);
+    content: "";
+    display: inline-block;
+    background-repeat: no-repeat;
+    vertical-align: middle;
+    background-size: cover;
+    position: absolute;
+    top: 50%;
+    left: 12px;
+    transform: translateY(-45%);
+    width: 21px;
+    height: 20px;
+}
+
+.btn--more {
+    padding: 10px 0 9px;
+    font-size: 14px;
+}
+
+.btn--more::before {
+    background-image: url(../../images/btn-arrow.svg);
+    content: "";
+    display: inline-block;
+    background-repeat: no-repeat;
+    vertical-align: middle;
+    background-size: contain;
+    position: absolute;
+    top: 50%;
+    right: 16px;
+    transform: translateY(-51%);
+    width: 6px;
+    height: 12px;
+}
+
+/* Visibility Utilities */
+.sp-only {
+    display: none;
+}
+
+/* Interactive States
+***************************************************************/
+@media screen and (min-width: 680px) {
+    .btn--onlineshop:hover,
+    .btn--more:hover,
+    .btn--contact:hover {
+        opacity: 0.7;
+    }
+}
+
+/* Tablet Layout (681px - 1200px)
+***************************************************************/
+@media screen and (min-width: 681px) and (max-width: 1200px) {
+    html {
+        font-size: 1.333vw;
+    }
+
+    .inner {
+        max-width: 70.833vw;
+    }
+    
+    .inner2 {
+        max-width: 90vw;
+    }
+    
+    .title {
+        margin-top: 0.5vw;
+    }
+    
+    .sub-title {
+        font-size: 3vw;
+    }
+    
+    .bg1 {
+        border-radius: 0 0 5vw 5vw;
+    }
+    
+    .bg2 {
+        padding-bottom: 16.667vw;
+        margin-top: -6.667vw;
+    }
+    
+    .left-text {
+        font-size: 10vw;
+        left: -0.667vw;
+    }
+
+    /* Tablet Buttons */
+    .btn {
+        width: 13.333vw;
+        border-radius: 1.833vw;
+    }
+    
+    .btn--contact {
+        padding: 0.667vw 0 0.75vw;
+    }
+    
+    .btn--contact::before {
+        left: 1.333vw;
+        width: 1.583vw;
+        height: 1.167vw;
+    }
+    
+    .btn--onlineshop {
+        padding: 0.667vw 0 0.75vw 0.667vw;
+    }
+    
+    .btn--onlineshop::before {
+        left: 1vw;
+        width: 1.75vw;
+        height: 1.667vw;
+    }
+    
+    .btn--more {
+        padding: 0.833vw 0 0.75vw;
+        font-size: 1.167vw;
+    }
+    
+    .btn--more::before {
+        right: 1.333vw;
+        width: 0.5vw;
+        height: 1vw;
+    }
+}
+
+/* Mobile Layout (<= 680px)
+***************************************************************/
+@media screen and (max-width: 680px) {
+    .sp-only {
+        display: block;
+    }
+
+    .pc-only {
+        display: none;
+    }
+
+    .title {
+        font-size: 15px;
+    }
+
+    .sub-title {
+        font-size: 32px;
+        margin-top: 1.6vw;
+        line-height: 1.25;
+    }
+
+    .bg2 {
+        padding-bottom: 53.33vw;
+    }
+
+    .left-text {
+        display: none;
+    }
+
+    /* Mobile Buttons */
+    .btn {
+        width: 160px;
+        border-radius: 22px;
+        margin: 0 auto;
+        display: block;
+    }
+    
+    .btn--contact::before {
+        left: 16px;
+        width: 19px;
+        height: 14px;
+    }
+
+    .btn--onlineshop::before {
+        left: 12px;
+        width: 21px;
+        height: 20px;
+    }
+
+    .btn--more {
+        margin-top: 8vw;
+    }
+}
